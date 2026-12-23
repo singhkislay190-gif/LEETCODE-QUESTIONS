@@ -11,6 +11,7 @@
 | [0016-3sum-closest](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0027-remove-element) |
+| [0037-sudoku-solver](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0037-sudoku-solver) |
 | [0045-jump-game-ii](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0045-jump-game-ii) |
 | [0088-merge-sorted-array](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0088-merge-sorted-array) |
 | [0622-design-circular-queue](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0622-design-circular-queue) |
@@ -104,6 +105,7 @@
 | [0012-integer-to-roman](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0037-sudoku-solver) |
 | [0141-linked-list-cycle](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0160-intersection-of-two-linked-lists) |
 ## Sorting
@@ -117,6 +119,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0037-sudoku-solver) |
 ## Linked List
 |  |
 | ------- |
@@ -193,4 +196,16 @@
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0852-peak-index-in-a-mountain-array) |
+## Matrix
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0037-sudoku-solver) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/singhkislay190-gif/LEETCODE-QUESTIONS/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
